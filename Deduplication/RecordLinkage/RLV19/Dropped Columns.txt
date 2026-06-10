@@ -1,0 +1,17 @@
+Dropped Columns
+Latitude
+Longitude
+Gender
+Email
+Fax
+Mobile
+Phone
+Pincode
+
+Columns
+Customer_Name
+Address1
+Address2
+Local_Area
+City
+Qualification

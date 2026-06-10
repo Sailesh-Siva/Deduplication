@@ -1,0 +1,123 @@
+Week 1
+Install VSCode and set u envirinment for Python
+Python fundamentals
+Python loops / data types / variables
+Python functions
+Python classes
+Sample POC 1
+Create a calculator class that takes two numbers as an input from the user from command line
+Program must automatically calculate the addition / subtraction / division / multiplication and modulo
+System must print the results nicely
+Sample POC 2
+Create a emmployee class with the following properties 0 Firstname, LastName, MiddleName, Company Name, Date of Birth, Date Of Joining and Male / Female
+Create three employees with in the program
+In the class create a method called DisplayName
+Call DisplayName for each employee Object
+The message must be "Your employee name is << First Name >> + << Last Name >> and your age is << calculate age using Date of Birth >> and you joined << company name >> - << calculate the days from today to Date of joining >> ago
+example message - Your Employee name is Vijayaprasad V R and your age is 45 and you joined Swaas, 400 days ago
+
+
+Week 2
+
+# Learn numpy
+https://www.w3schools.com/python/numpy/default.asp
+
+# Sample Programs
+
+Problem Statement:
+
+You work in XYZ Company as a Python. The company officials want you to build a python program.
+
+Tasks to be performed:
+
+1. Create a function that takes dimensions as tuples e.g.(3, 3) and a numeric value and returns a
+Numpy array of the given dimension filled with the given value e.g.: solve((3, 3), 5) will return
+[
+ [5, 5, 5],
+ [5, 5, 5],
+ [5, 5, 5]
+]
+
+2. Create a method that takes n Numpy arrays of same dimensions sums them and return the
+answer.
+
+3. Given a 2 D Array of N X M Dimension, Write a function that accepts this array as well as two
+numbers N and M. The method should return the top-left N X M sub matrix e.g:
+ [
+ [1, 2, 3],
+ [4, 5, 6],
+ [7, 8, 9],
+ ]
+top_left_sub_matrix (matrix, 2, 2) -> should return:
+ [
+ [1, 2]
+ [4, 5]
+ ]
+
+4. Given a 2 D Array of N X M Dimension, Write a function that accepts this array as well as two
+numbers N and M The method should return the bottom-right N X M sub matrix e.g.:
+ [
+ [1, 2, 3],
+ [4, 5, 6],
+ [7, 8, 9],
+ ]
+sub_matrix(matrix, 1, 1) -> should return : (Keep in mind these arrays are zero indexed)
+ [
+ [5, 6]
+ [8, 9]
+ ]
+
+5. Given a 1 D Numpy Array. Write a function that accepts this array as parameters. The method
+should return a dictionary with 'mean' and 'std_dev' as key and array's mean and array's
+standard deviation as values:
+ [1, 1, 1]
+
+solution(arr) -> should return :
+ {'mean': 1.0, 'std_dev': 0.0}
+
+
+
+Week 3
+
+1. Write a function that takes start and end of a range returns a Pandas series object containing numbers within that range. In case the user does not pass start or end or both they should default to 1 and 10 respectively.
+eg.
+range_series() -> Should Return a pandas series from 1 to 10
+range_series(5) -> Should Return a pandas series from 5 to 10
+range_series(5, 10) -> Should Return a pandas series from 5 to 10.
+
+
+2. Create a function that takes in two lists named keys and values as arguments.
+Keys would be strings and contain n string values.
+Values would be a list containing n lists.
+The methods should return a new pandas dataframe with keys as column names and values as their corresponding values
+e.g. -> create_dataframe(["One", "Two"], [["X", "Y"], ["A", "B"]]) -> should return a dataframe
+One Two
+0 X A
+1 Y B
+
+3. Create a function that concatenates two dataframes. Use previously created function to create two dataframes and pass them as parameters Make sure that the indexes are reset before returning:
+
+4. Write code to load data from cars.csv into a dataframe and print its details. Details like: 'count', 'mean', 'std', 'min', '25%', '50%', '75%', 'max'.
+
+5. Write a method that will take a column name as argument and return the name of the column with which the
+given column has the highest correlation.
+The data to be used is the cars dataset.
+The returned value should not the column named that was passed as the parameters.
+E.G: get_max_correlated_column('mpg') -> should return 'drat'
+
+6. You work in XYZ Corporation as a Data Analyst. Your corporation has told you to analyze the customer_churn dataset with various functions.
+1. Display the top 100 records from the original data frame.
+2. Display the last 10 records from the data frame.
+3. Display the last record from the data frame.
+
+
+7. You work in XYZ Corporation as a Data Analyst. Your corporation has told you to analyze the customer_churn dataset with various functions.
+1. Now from the churn data frame, try to sort the data by the tenure column according to the descending order.
+2. Fetch all the records that are satisfying the following condition:
+a. Tenure>50 and the gender as ‘Female’.
+b. Gender as ‘Male’ and SeniorCitizen as 0.
+c. TechSupport as ‘Yes’ and Churn as ‘No’.
+d. Contract type as ‘Month-to-month’ and Churn as ‘Yes’.
+
+
+

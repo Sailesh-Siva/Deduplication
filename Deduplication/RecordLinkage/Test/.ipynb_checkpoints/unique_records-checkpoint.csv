@@ -1,0 +1,216 @@
+patient_id,given_name,surname,date_of_birth,address_1,postcode,phone_number
+rec-0-dup-0,kyle,,19930413,tangari street,2607,0801980712
+rec-10-dup-0,bailley,mcnwabb,,herronjcrescent,4181,0486372403
+rec-10-dup-4,baily,mcnabb,,herron crescent,5118,0486373403
+rec-1000-dup-0,zachary,guzman,19107012,carbeen syreet,3118,0211995580
+rec-1002-dup-1,benedict,patrickson,20069518,alsop close,407,61865117075
+rec-1005-dup-0,tennyson,oliver,19820514,burdekin street,4580,
+rec-1005-dup-2,tennyson,oliver,19820514,burdekin street,4805,
+rec-1007-dup-1,blake,merrickson,19781227,raynerplace,3850,61247588446
+rec-1008-org,chloe,abbetmeyer,,o dea place,4413,222446244
+rec-1010-org,olivia,mbacke,19540303,duggan street,4124,61238139227
+rec-1012-dup-3,laurren,jeevsn,19890922,bingley czescent,4180,227402936
+rec-1012-dup-4,lauren,jevean,19890922,bingley crrscent,4830,227402636
+rec-1015-dup-0,emiily,griffith,19960834,maidmentdplace,3313,0872121018
+rec-1017-org,hannah,chuo,19930608,ellerston avenue,3011,0868942106
+rec-1019-dup-0,shakifa,aaerg,19891201,macrossan crescent,2506,0209376058
+rec-1019-dup-1,shakira,aaberg,19891202,macrossancrescent,2569,0209376058
+rec-1019-org,shakira,aaberg,19891201,macrossan crescent,2560,0209376058
+rec-102-dup-1,kateyn,pat,20007017,heard street,2202,0297540578
+rec-1020-org,brianna,pond,19881001,clive steele avenue,7011,0821083273
+rec-1021-dup-4,rily,hren,19890405,eyre tsreet,3214,882322449
+rec-1022-org,ryley,badcoke,19851226,jaeger circuit,5097,883710416
+rec-1023-dup-1,ebond,vamshie,19950508,priddle srtreet,5215,61275842964
+rec-1024-org,christopher,craddock,19871026,gouger street,3995,280812951
+rec-1025-dup-1,georkgia,sutsnto,,northbourne flats,3917,0353940449
+rec-1026-dup-0,matrhew,meyrck,19870728,dee street,4710,0307596795
+rec-1026-dup-4,matthew,meyricm,19870728,dee steeet,4107,0307597695
+rec-1028-dup-4,lara,abbitt,19960824,rich street,4585,61389242697
+rec-1030-org,molly,scottjackson,,oakover circuit,3141,61276865516
+rec-1032-dup-1,taulah,awyong,19950607,jingara,2144,0333076084
+rec-1032-dup-2,taylah,awylng,19950697,bavin street,2514,0333077084
+rec-1035-org,tiarna,chuo,20061021,parkhill street,7018,0818872295
+rec-1036-dup-1,,,19860313,gallowaystreet,2184,823588408
+rec-1037-dup-0,jacob,shaykat,19640140,wandoo street,3048,0306877449
+rec-1037-dup-2,jaclb,shaukat,19640130,wandoo street,3804,0306877449
+rec-1038-org,lachlan,tran,19920326,yanda street,2114,61869736779
+rec-1039-dup-1,brinly,stratou,19121127,gosse street,3914,280744341
+rec-104-org,benjamin,hodges,,,6057,0864677469
+rec-1044-dup-4,jake,virasna,19890211,gurrostreet,5147,811029654
+rec-1045-dup-2,annabekle,jahankhatoon,19910822,bisdee street,2043,0720561972
+rec-1046-dup-0,isabella,clarke,19971021,whitty crescent,4146,0752750267
+rec-1046-dup-1,isabedlla,clarke,19971321,whitty crescent,4614,0752759267
+rec-1048-dup-1,harrion,steed,19914206,bunurungclose,4825,0274693043
+rec-1048-dup-2,harruson,steed,19941206,bunurung close,4258,0274603043
+rec-1049-dup-2,beth,chrijtensen,19900218,elkingtorn street,3032,61223529377
+rec-105-dup-0,biana,phelps,19951113,mainwaring rich circuit,3065,0356009731
+rec-105-dup-1,biancs,phelps,19951113,mainwaring rich circuit,3059,0356090731
+rec-1050-dup-0,nlake,omerovic,19910330,lamington street,2629,284427274
+rec-1050-dup-1,blake,omerovic,19910330,lamingto nstreet,2602,284472274
+rec-1051-dup-3,noae,scogin,20071025,jindabyne street,2288,0853629966
+rec-1051-dup-4,nosh,scogen,20071025,jindabyne street,2820,0853629966
+rec-1052-dup-2,,seiler,19861219,fincham crescent,6146,
+rec-1053-org,zac,fuller,19910831,smiths road,4127,0422329570
+rec-1054-dup-0,luke,thribhuvana,19590326,,2805,
+rec-1054-dup-4,chleo,thribhuvana,19900017,,2058,
+rec-1055-org,isabella,hill,19841018,kootingal street,6063,0340556247
+rec-1056-org,kaitlin,garrod,,dinnison circuit,2097,225406791
+rec-1057-dup-1,jonahton,salas,19043010,boothby place,2284,744107051
+rec-1058-dup-1,joshua,sune,19931106,hancock ntreet,5401,0272063502
+rec-1058-dup-2,joshua,suen,19930106,hancock srreet,4561,0272063502
+rec-106-dup-2,,rozic,19904326,bootleplace,2173,299778871
+rec-1060-dup-0,,vihavainen,,chewings sreet,2515,
+rec-1060-dup-3,,vihavainwn,,chewings street,2156,
+rec-1062-dup-1,isabella,muthanna,19910522,zadow place,4096,61306241196
+rec-1063-dup-1,danielle,strampher,19476020,wheelwrightgcrescent,5935,213977388
+rec-1066-dup-1,stidolph,emmerson,,marungal avenue,6238,61839160934
+rec-1066-dup-4,emmrson,stidolph,19940629,marungalyavenue,6231,61839160934
+rec-1068-dup-2,,khol,19890819,gingana dtreet,2253,0817059063
+rec-1068-dup-3,,khoo,19890719,gingana street,2520,0810759063
+rec-1070-dup-0,ashr,luma,19811231,,5034,61808751943
+rec-1071-org,bayden,narmada,19810718,brid place,4178,0236031077
+rec-1072-dup-0,jess,couto,19950218,brophy street,7216,0229968536
+rec-1078-dup-1,benjamij,little,19901101,,1350,61291731235
+rec-1079-dup-0,kydan,josephs,19860217,jobson olace,2300,248083535
+rec-1080-dup-0,felickty,castaneea,19880906,jenkinson street,5350,0429992646
+rec-1081-dup-0,jackson,stehens,19201222,,4065,0775431273
+rec-1081-dup-2,jackson,stephens,19770893,,4604,0774531273
+rec-1082-org,madison,dyk,19881024,schwarz place,4037,859727496
+rec-1083-org,mikayla,aitken,,ayers fowler street,4553,289177605
+rec-1085-org,flynn,sjo,19860428,boustead circuit,2088,61818176815
+rec-1086-dup-1,shakirq,alford,20130912,mcmillan crescent,2342,0433998113
+rec-1086-org,shakira,alford,20130912,mcmillan crescent,2340,0433898113
+rec-1089-dup-0,abbeu,tsitsani,19825505,torres street,2322,0389269095
+rec-1089-dup-1,abbey,tsitsani,19880408,torres street,2332,0389369095
+rec-109-dup-1,kenneth,badcoke,19770276,saywell place,7276,0849698183
+rec-109-dup-2,kennth,badcoke,19770106,saywellgplace,7727,0849998183
+rec-109-dup-3,kenneth,bafcoke,19770206,saywell place,7278,0849998183
+rec-1090-dup-0,kobe,scottjafkson,19898006,sid barnel crescent,4383,61390541080
+rec-1090-dup-1,kobze,scottjamckson,19890806,sid barnesjcrescent,4389,61395041080
+rec-1090-org,kobe,scottjackson,19890806,sid barnes crescent,4380,61390541080
+rec-1092-dup-0,abbey,abavt,19871116,starritt place,3129,0303600845
+rec-1095-org,nicholas,joo,19501124,duffy street,3019,0459539702
+rec-1096-dup-0,daniel,aafcy,19800110,onkaparinga crescent,3632,61237641137
+rec-1096-dup-3,daniel,aarcy,19809110,onkaparingacrescent,6331,61237641137
+rec-1098-dup-0,harridon,clason,19831209,jelbart stfeet,2630,61218131201
+rec-1100-dup-0,holden,zac,19980917,de littleu circuit,3815,
+rec-1100-dup-2,za,holden,19980917,de littlexcircuit,3183,
+rec-1100-dup-3,zaoc,holden,19980917,de littlepcircuit,3831,
+rec-1102-dup-1,allanah,travern,19912024,john young crescent,2587,61351634656
+rec-1103-org,millie,chiang,19900116,scantlebury crescent,5253,0843509289
+rec-1104-org,tahni,acosta,19831204,macpherson street,5162,0408199923
+rec-1105-org,ethan,chase,19801222,milford street,4621,0428252711
+rec-1107-org,sophie,lawson,19920928,rollston street,2011,386793136
+rec-1108-org,dante,aarts,20090315,haynes place,4226,0361527269
+rec-111-org,imogen,leung,20070411,harbison crescent,5154,
+rec-1110-dup-0,rachel,strahn,20061017,lenehanstreet,4887,0756327252
+rec-1110-dup-1,rachel,strahn,20061017,lenehan street,4877,
+rec-1110-org,rachel,strahn,20061017,lenehan street,4878,0756237252
+rec-1111-dup-1,abat,tara,19606218,masson street,3108,61315420488
+rec-1112-org,emma,dharuna,19880106,bourne street,3927,
+rec-1113-dup-1,wilson,priebke,19980926,chauncy crescent,5628,0739366368
+rec-1114-dup-2,joanna,yocemeto,19880503,ballumbir street,5242,0860440928
+rec-1114-dup-4,joanns,yocemento,19889503,ballumbir street,5421,0860470928
+rec-1115-dup-2,maia,aajre,19860930,london circuit,2749,61203519319
+rec-1119-dup-0,rayn,streckfuss,20008710,ferris ttreet,5078,61236420855
+rec-1119-dup-2,ryian,streckfuss,20087010,ferris street,5487,61236240855
+rec-112-dup-1,charli,acevedo,19930618,wilkins street,4162,741682766
+rec-1120-dup-0,chaelotte,phornprapha,19340307,bardsley place,2053,0841448967
+rec-1120-dup-1,charlotte,phornprapha,19340307,bardsleykplace,2036,0841449767
+rec-1121-org,joshua,tipton,19340703,mcclintock street,4113,
+rec-1123-dup-2,alexandra,cotton,20090415,cunninham street,2206,264152220
+rec-1124-dup-3,gabrielle,sedlek,19870918,salomonsuplace,2468,61898839470
+rec-1127-dup-4,ethac,scogi,19920119,biddlecombw street,3028,356888477
+rec-1129-org,damien,beckett,19961006,mannheim street,3041,0444254660
+rec-113-dup-2,pace,galbraith,19900910,garis place,3700,0272605571
+rec-1130-dup-3,hamish,dzwo,19409821,swindex street,2635,826167511
+rec-1131-org,hayden,yunipingu,19990508,nulsen circuit,2604,61812003518
+rec-1133-dup-2,elliw,finlay,19851006,lochee pqace,2242,0817436077
+rec-1134-dup-0,laura,caldwcll,19940087,bargang crescent,2719,0738360628
+rec-1136-org,claudia,ywan,19830716,postle circuit,4115,61874932617
+rec-1137-dup-1,imogqn,brzezinska,19760059,launcestonstreet,5314,0862158498
+rec-1138-dup-1,mimi,iu,19920614,fleetwood smitj street,4020,0217541582
+rec-1138-dup-3,jemina,iu,19920614,fleetwood smith street,4039,0213514582
+rec-114-org,imogen,aaberg,19930520,chippindall circuit,4352,61372859945
+rec-1140-dup-2,amaua,sclafani,19860718,ulverstone street,2860,61229889417
+rec-1140-dup-4,amaya,sclafang,19860718,ulverston street,2608,61229889317
+rec-1142-org,carla,jyau,19980930,keira street,3135,735603716
+rec-1145-dup-2,deakim,aarcy,19990102,cleland dtreet,2187,839399939
+rec-1146-dup-1,nichxlas,sudha,19880124,casson sreet,4281,0327742117
+rec-1146-dup-2,nicholas,sudfa,19881024,casson street,4128,0327742117
+rec-1147-org,alissa,streich,19900404,dallas place,2106,0267542654
+rec-1148-dup-2,caleb,vipin,19891001,lissoy holdings,6513,
+rec-115-dup-3,racjel,sampath,19830224,cuthbertson crescent,2327,61338051692
+rec-1151-dup-2,bryon,ness,,james smith circuit,4229,0308457913
+rec-1151-dup-4,brydon,nesd,19830807,james smith circuit,4202,0308547913
+rec-1152-dup-2,finly,britto,19791909,packer s treet,6706,0423802008
+rec-1153-org,sophie,aballon,19380114,goyder street,6395,0828573336
+rec-1155-dup-1,annabelle,augustic,19530727,mcquade wlose,3131,281436973
+rec-1155-dup-3,annabelle,auguatic,19530727,mcquadec lose,3138,281436973
+rec-1158-dup-2,lachlan,pacw,,ross smith crescent,3012,0468207255
+rec-1159-dup-1,emioly,wyatt,19900814,bungonia street,3086,325780048
+rec-1160-dup-1,alanna,sniders,19891119,,5064,813828332
+rec-1163-dup-1,calum,richardaon,,cockatoo close,2068,0815761907
+rec-1163-dup-4,callum,richarsson,,cockatoo xlose,1268,0815721907
+rec-1164-dup-0,,surujnarine,,pandanua street,2032,0289870375
+rec-1166-org,sonja,witherspoon,20001031,mcwhae circuit,3658,61872112288
+rec-1167-dup-0,danny,aabefg,19880202,chillagoe street,3896,0413613712
+rec-1167-dup-2,daniel,aabeg,19880202,chillagok street,3916,0413613712
+rec-1167-dup-3,daniel,aabrrg,19889202,chillago estreet,3169,0413613712
+rec-1169-org,jacob,declercq,19820422,pinkstone place,2810,0334933698
+rec-1170-dup-0,joshua,verrion,19011020,burara crescent,3106,0796360511
+rec-1170-dup-2,josuha,edison,,burara cescent,3166,
+rec-1171-org,mya,taylor,19910325,leakey place,5252,61375200678
+rec-1172-dup-2,kivel,jessica,19971008,wilsmore crescent,2205,61395829242
+rec-1174-dup-2,bryce,worosun,19871120,goodenis street,6095,0865179186
+rec-1175-dup-3,caitlin,attwater,19880803,aurora flose,4816,61849036441
+rec-1179-dup-0,lachlan,ramalingam,19191032,pinkerton circuit,3801,322593191
+rec-1180-dup-0,nikki,wheatley,20080505,burkitt stleet,2516,0841700438
+rec-1180-dup-2,nikmi,alfson,20080585,burkitf street,5217,0841700438
+rec-1182-org,jordan,sytsov,19810228,herron crescent,7292,385142409
+rec-1183-org,tayah,proudfoot,19980901,barlow street,3068,705117278
+rec-1184-org,emma,mcmillan,19550720,harris street,5008,61836291082
+rec-1185-org,christopher,jonsson,19901103,banksia street,2095,0253491975
+rec-1186-dup-1,joshja,strehovski,20120729,castleton cfescent,7250,61253576467
+rec-1187-dup-0,seanna,privsek,19880609,antis srreet,4738,61242241989
+rec-1187-dup-1,sesnna,privsek,19880609,antis steeet,7437,61242241989
+rec-1187-org,seanna,privsek,19880609,antis street,4737,61242241989
+rec-1188-dup-4,amy,lakovzc,19991013,gouger street,2231,61313112151
+rec-1189-org,erin,carr,,woralul street,7004,832900995
+rec-119-dup-2,micah,stranger,,namadgi curcuit,7091,61873602132
+rec-1190-dup-1,max,valentine,19940531,tallon place,2024,0879587766
+rec-1192-dup-1,jesse,pachco,19021002,macgregornstreet,6155,775107457
+rec-1192-dup-2,jeses,paceco,19021002,macgregor street,6186,775104757
+rec-1194-dup-1,joshua,paulino,19691226,gabriel place,2465,274453655
+rec-1194-dup-2,joshua,paulifno,19691226,gabrielp lace,2166,274435655
+rec-1198-dup-1,jayden,pokorn,19970201,smeatonbcircuit,6028,0346942176
+rec-1199-dup-0,kyle,scottjakson,19300609,harry hopman circuit,2017,745589145
+rec-12-dup-1,jacob,subbaratnam,19860204,wilson cerscent,3918,0870734072
+rec-12-dup-2,jacobe,subbaratnam,19860204,wilsoncrescent,3058,0870374072
+rec-12-dup-4,jacoib,subbararnam,19860204,wilson crscent,3081,0870364072
+rec-1200-dup-0,aikaterona,odoyile,19915210,decker olace,4019,248776161
+rec-1200-dup-2,akaterina,odofyle,19951410,decker place,4001,248776161
+rec-1201-org,sienna,malchugina,19790429,fred williams crescent,3272,0439021446
+rec-1202-dup-1,lucas,tyson,19930304,centaurusmstreet,6037,0807355934
+rec-1204-dup-2,teresa,che,20091119,bangala crescent,3151,61228005960
+rec-1205-dup-0,syella,tilak,19761106,stronguplace,2227,242944924
+rec-1206-dup-0,april,leung,19871229,coghill close,4143,845655188
+rec-1206-dup-3,aoril,leung,19871229,coghill close,4130,845655188
+rec-1207-dup-1,sandschulte,thomas,,lodder place,2175,290426497
+rec-1208-dup-0,elly,chuge,,boganp lace,4043,0232801628
+rec-1208-dup-3,elly,chyge,19960510,boganplace,4052,0232806628
+rec-1209-org,benjamin,streckfuss,19840129,willcock place,6156,0858938516
+rec-121-dup-2,maconal,stravhn,20036014,bishop place,6455,296794565
+rec-1212-dup-1,mikhala,padilla,19850214,gellibrand itreet,3056,61888774746
+rec-1213-dup-0,laureh,preetinder,,corella place,2258,0780137908
+rec-1213-dup-2,laurwn,priest,,corella place,2295,0780137908
+rec-1214-dup-0,wigliam,rivers,19960714,kilburn lose,6640,
+rec-1215-dup-3,benji,abbetemyer,20081209,clive steeld avenue,6288,0766203574
+rec-1219-org,jessica,robert,19840521,de chair street,5020,829023748
+rec-1220-dup-3,adcock,emiily,19220208,couvreur street,6135,0283597927
+rec-1221-dup-1,isabwlla,milligan,20110705,gilbert street,4295,61260315134
+rec-1223-dup-1,joshua,broms,19169812,,3361,211297210
+rec-1223-dup-2,jozshua,brams,19160812,,3613,211257210
+rec-1223-dup-3,joshu,brans,19160812,,7005,211297210
+rec-1224-dup-3,thomas,larsoh,19931027,coxen strdet,5083,0883556889
+rec-1226-dup-0,cassie,pogelsek,19940515,wilgaaplace,4556,0448018515
